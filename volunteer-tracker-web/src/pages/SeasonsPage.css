@@ -1,0 +1,37 @@
+.seasons-page { display: flex; flex-direction: column; gap: 24px; }
+.page-title { font-size: 24px; font-weight: 700; color: #1F2937; margin: 0 0 4px; }
+
+.season-hero { display: flex; gap: 24px; align-items: flex-start; }
+.season-badge { width: 72px; height: 72px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 36px; flex-shrink: 0; }
+.season-info { flex: 1; }
+.season-name { font-size: 22px; font-weight: 700; color: #1F2937; margin: 0 0 6px; }
+.season-desc { color: #6B7280; font-size: 14px; margin: 0 0 12px; }
+
+.season-meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.season-chip { background: #F3F4F6; border-radius: 20px; padding: 4px 14px; font-size: 13px; color: #374151; }
+.season-chip.highlight { background: #FFF3E0; color: #FB8C00; font-weight: 600; }
+
+.season-progress-wrap { height: 10px; background: #E5E7EB; border-radius: 99px; overflow: hidden; margin-bottom: 6px; }
+.season-progress-bar { height: 100%; background: linear-gradient(90deg, #8E24AA, #E040FB); border-radius: 99px; transition: width 0.6s ease; }
+.season-progress-label { font-size: 12px; color: #9CA3AF; }
+
+.season-ranking { display: flex; flex-direction: column; gap: 8px; }
+.ranking-row { display: flex; align-items: center; gap: 14px; padding: 12px 16px; background: #F9FAFB; border-radius: 12px; transition: background 0.2s; }
+.ranking-row.top-three { background: #FFF8E1; }
+.ranking-row.is-me { background: #E8F0FE; outline: 2px solid #1A73E8; }
+.rank-number { width: 36px; text-align: center; font-size: 15px; font-weight: 700; color: #6B7280; }
+.medal { font-size: 22px; }
+.rank-avatar { width: 36px; height: 36px; border-radius: 50%; background: #E5E7EB; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #374151; flex-shrink: 0; }
+.rank-name { flex: 1; font-size: 14px; font-weight: 500; color: #1F2937; display: flex; align-items: center; gap: 8px; }
+.you-chip { background: #1A73E8; color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 10px; }
+.rank-points { font-weight: 700; color: #FB8C00; font-size: 14px; }
+
+.all-seasons { display: flex; flex-direction: column; gap: 10px; }
+.season-item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: #F9FAFB; border-radius: 12px; }
+.season-item.active { background: #F3E5F5; }
+.season-item-badge { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+.season-item-info { flex: 1; }
+.season-item-name { font-size: 15px; font-weight: 600; color: #1F2937; }
+.season-item-dates { font-size: 12px; color: #9CA3AF; margin-top: 2px; }
+.season-item-desc { font-size: 13px; color: #6B7280; margin-top: 4px; }
+.active-chip { background: #8E24AA; color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }

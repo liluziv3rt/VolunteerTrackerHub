@@ -1,0 +1,19 @@
+.checkin-modal { max-width: 480px; }
+.checkin-success { text-align: center; padding: 40px; max-width: 360px; }
+.checkin-success h2 { font-size: 22px; font-weight: 700; margin: 12px 0 8px; }
+.checkin-success p  { color: #6B7280; font-size: 14px; }
+
+.hours-slider-wrap { flex: 1; position: relative; }
+.hours-slider-wrap input[type=range] { width: 100%; accent-color: #1A73E8; }
+
+.geo-block {
+  background: #F9FAFB; border: 1.5px solid; border-radius: 10px;
+  padding: 10px 14px; margin-bottom: 16px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 13px;
+}
+.btn-geo-refresh {
+  background: none; border: 1px solid #E5E7EB; border-radius: 8px;
+  padding: 4px 10px; font-size: 12px; cursor: pointer;
+}
+.btn-geo-refresh:hover { background: #F3F4F6; }

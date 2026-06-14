@@ -1,0 +1,147 @@
+.profile-page { display: flex; flex-direction: column; gap: 16px; }
+
+/* ── Hero ── */
+.profile-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 28px 32px;
+}
+.profile-hero-left { display: flex; align-items: flex-start; gap: 24px; flex: 1; }
+
+/* ── Avatar ── */
+.profile-avatar-wrap {
+  position: relative;
+  width: 90px; height: 90px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.profile-avatar-wrap.clickable { cursor: pointer; }
+.profile-avatar-wrap.clickable:hover .profile-avatar-overlay { opacity: 1; }
+
+.profile-avatar-initials {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #1A73E8, #6B48FF);
+  color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 700;
+}
+.profile-avatar-img { width: 100%; height: 100%; object-fit: cover; }
+.profile-avatar-overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; opacity: 0;
+  transition: opacity 0.2s;
+}
+
+/* ── Info ── */
+.profile-name {
+  font-size: 22px; font-weight: 800;
+  color: #1A1D23; letter-spacing: -0.3px; margin-bottom: 8px;
+}
+.profile-role-badge {
+  display: inline-block; padding: 4px 12px; border-radius: 20px;
+  font-size: 12px; font-weight: 600; margin-bottom: 8px;
+}
+.profile-meta { font-size: 13px; color: #6B7280; margin-bottom: 8px; }
+.profile-bio  { font-size: 14px; color: #374151; margin-top: 8px; max-width: 520px; line-height: 1.5; }
+
+/* ── Socials ── */
+.profile-socials { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.social-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 500;
+  transition: transform 0.1s;
+}
+.social-chip:hover { transform: translateY(-1px); }
+.social-chip.telegram { background: #E3F2FD; color: #1565C0; }
+.social-chip.vk       { background: #E8F0FE; color: #1A237E; }
+.social-chip.github   { background: #F3F4F6; color: #1A1D23; }
+.social-chip.phone    { background: #E6F4EA; color: #1B5E20; }
+
+.profile-actions { display: flex; flex-direction: column; gap: 8px; flex-shrink: 0; }
+
+/* ── Stats grid ── */
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+.profile-stat {
+  border-radius: 14px;
+  padding: 18px 12px;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.profile-stat-icon  { font-size: 26px; margin-bottom: 8px; }
+.profile-stat-value { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
+.profile-stat-label { font-size: 10px; color: #6B7280; margin-top: 4px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.03em; }
+
+/* ── Section heading ── */
+.section-heading { font-size: 15px; font-weight: 700; color: #1A1D23; margin-bottom: 16px; }
+
+/* ── Activity ── */
+.profile-activity { display: flex; flex-direction: column; }
+.pa-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 0; border-bottom: 1px solid #F9FAFB;
+}
+.pa-item:last-child { border-bottom: none; }
+.pa-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; flex-shrink: 0;
+}
+.pa-body  { flex: 1; min-width: 0; }
+.pa-title { font-size: 13px; font-weight: 600; color: #1A1D23;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pa-time  { font-size: 11px; color: #9CA3AF; margin-top: 2px; }
+.pa-points { font-size: 13px; font-weight: 700; color: #34A853; flex-shrink: 0; }
+
+/* ── Modal ── */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000; backdrop-filter: blur(2px);
+}
+.modal {
+  background: white; border-radius: 16px; padding: 32px;
+  width: 100%; max-width: 520px; max-height: 90vh; overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+/* Skills section */
+.profile-skills { display: flex; flex-direction: column; gap: 12px; }
+.ps-item { display: flex; align-items: center; gap: 14px; padding: 12px; background: #F9FAFB; border-radius: 12px; }
+.ps-icon { width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.ps-info { flex: 1; }
+.ps-name { font-size: 14px; font-weight: 600; color: #1F2937; }
+.ps-cat { font-size: 12px; color: #9CA3AF; margin-top: 1px; }
+.ps-bar-wrap { height: 6px; background: #E5E7EB; border-radius: 99px; overflow: hidden; margin: 6px 0 3px; }
+.ps-bar { height: 100%; border-radius: 99px; transition: width 0.5s ease; }
+.ps-meta { font-size: 11px; color: #9CA3AF; }
+.ps-level { border-radius: 20px; padding: 4px 12px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+
+/* Thanks section */
+.thanks-badge { background: #7C3AED; color: #fff; border-radius: 20px; padding: 2px 10px; font-size: 12px; margin-left: 8px; }
+.profile-thanks { display: flex; flex-direction: column; gap: 10px; }
+.pt-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px; background: #F9FAFB; border-radius: 12px; }
+.pt-avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #667eea, #764ba2); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0; }
+.pt-body { flex: 1; }
+.pt-from { font-size: 14px; font-weight: 700; color: #1F2937; }
+.pt-msg { font-size: 13px; color: #374151; margin-top: 3px; line-height: 1.4; }
+.pt-cat { font-size: 12px; color: #7C3AED; margin-top: 4px; }
+.pt-time { font-size: 12px; color: #9CA3AF; white-space: nowrap; flex-shrink: 0; }
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .profile-stats-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 700px) {
+  .profile-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .profile-hero { flex-direction: column; }
+}

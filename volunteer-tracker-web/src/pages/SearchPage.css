@@ -1,0 +1,75 @@
+.search-page { display: flex; flex-direction: column; gap: 20px; }
+
+.search-hero {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #F4F6FA;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  transition: border-color 0.15s;
+}
+.search-bar:focus-within { border-color: var(--primary); background: white; }
+.search-icon   { font-size: 18px; }
+.search-input  {
+  flex: 1; border: none; background: transparent;
+  font-size: 16px; color: #1A1D23;
+}
+.search-input::placeholder { color: #9CA3AF; }
+.search-spinner { font-size: 16px; }
+
+.search-empty {
+  text-align: center; padding: 60px;
+  color: #9CA3AF; font-size: 15px;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+}
+
+.search-count { font-size: 13px; color: #9CA3AF; margin-bottom: 12px; }
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 12px;
+}
+
+.search-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  border: 1.5px solid transparent;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+.search-card:hover {
+  border-color: #E8F0FE;
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+
+.sc-avatar {
+  width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, #1A73E8, #6B48FF);
+  color: white; display: flex; align-items: center; justify-content: center;
+  font-size: 16px; font-weight: 700; text-transform: uppercase;
+  overflow: hidden;
+}
+.sc-avatar-img { width: 100%; height: 100%; object-fit: cover; }
+
+.sc-body  { flex: 1; min-width: 0; }
+.sc-name  { font-size: 14px; font-weight: 700; color: #1A1D23; }
+.sc-email { font-size: 12px; color: #9CA3AF; margin-top: 2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.sc-points { text-align: center; flex-shrink: 0; }

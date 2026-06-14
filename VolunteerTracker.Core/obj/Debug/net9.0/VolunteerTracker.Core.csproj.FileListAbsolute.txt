@@ -1,0 +1,13 @@
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\bin\Debug\net9.0\VolunteerTracker.Core.deps.json
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\bin\Debug\net9.0\VolunteerTracker.Core.dll
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\bin\Debug\net9.0\VolunteerTracker.Core.pdb
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.csproj.AssemblyReference.cache
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.AssemblyInfoInputs.cache
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.AssemblyInfo.cs
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.csproj.CoreCompileInputs.cache
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.sourcelink.json
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.dll
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\refint\VolunteerTracker.Core.dll
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\VolunteerTracker.Core.pdb
+E:\Volunteer Tracker\Volunteer Tracker\VolunteerTracker.Core\obj\Debug\net9.0\ref\VolunteerTracker.Core.dll

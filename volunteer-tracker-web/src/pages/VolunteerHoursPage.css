@@ -1,0 +1,55 @@
+.hours-page { display: flex; flex-direction: column; gap: 20px; }
+
+.hours-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+}
+.h-stat {
+  border-radius: 16px; padding: 18px 14px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+}
+.h-stat-icon { font-size: 24px; }
+.h-stat-value { font-size: 26px; font-weight: 800; }
+.h-stat-label { font-size: 12px; color: #6B7280; }
+
+.engagement-card {}
+.gauge-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.gauge-label { font-size: 12px; color: #6B7280; text-align: center; white-space: pre-line; }
+
+/* Heatmap */
+.heatmap-wrap { overflow-x: auto; padding-bottom: 8px; }
+.heatmap-months { display: flex; gap: 4px; margin-bottom: 4px; font-size: 11px; color: #9CA3AF; padding-left: 4px; }
+.heatmap-grid { display: flex; gap: 3px; }
+.heatmap-col { display: flex; flex-direction: column; gap: 3px; }
+.heatmap-cell { width: 12px; height: 12px; border-radius: 3px; cursor: pointer; transition: opacity 0.15s; }
+.heatmap-cell:hover { opacity: 0.7; }
+.heatmap-legend { display: flex; align-items: center; gap: 4px; margin-top: 8px; font-size: 11px; color: #9CA3AF; }
+
+/* Monthly bars */
+.monthly-bars { display: flex; align-items: flex-end; gap: 8px; height: 160px; padding-bottom: 24px; position: relative; }
+.monthly-bar-col { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; height: 100%; justify-content: flex-end; }
+.monthly-bar-val { font-size: 11px; color: #1A73E8; font-weight: 700; min-height: 16px; }
+.monthly-bar-fill { background: linear-gradient(180deg, #1A73E8, #4FC3F7); border-radius: 6px 6px 0 0; width: 100%; min-height: 4px; transition: height 0.5s ease; }
+.monthly-bar-label { font-size: 11px; color: #9CA3AF; }
+
+/* Project hours */
+.project-hours-list { display: flex; flex-direction: column; gap: 12px; }
+.ph-row { display: flex; align-items: center; gap: 12px; }
+.ph-rank { width: 28px; text-align: center; font-size: 14px; font-weight: 700; color: #9CA3AF; }
+.ph-info { flex: 1; }
+.ph-title { font-size: 14px; font-weight: 600; color: #1F2937; margin-bottom: 4px; }
+.ph-bar-wrap { height: 8px; background: #E5E7EB; border-radius: 99px; overflow: hidden; }
+.ph-bar-fill { height: 100%; background: linear-gradient(90deg, #1A73E8, #4FC3F7); border-radius: 99px; transition: width 0.5s ease; }
+.ph-hours { font-size: 14px; font-weight: 700; color: #1A73E8; white-space: nowrap; }
+
+/* Checkins list */
+.checkins-list { display: flex; flex-direction: column; gap: 8px; }
+.checkin-row { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #F3F4F6; }
+.checkin-row:last-child { border-bottom: none; }
+.cr-date { font-size: 13px; color: #9CA3AF; width: 80px; white-space: nowrap; }
+.cr-info { flex: 1; }
+.cr-project { font-size: 14px; font-weight: 600; color: #1F2937; }
+.cr-comment { font-size: 12px; color: #6B7280; margin-top: 2px; }
+.cr-hours { font-size: 16px; font-weight: 700; color: #1E88E5; white-space: nowrap; }
+.cr-status { border-radius: 20px; padding: 4px 12px; font-size: 12px; font-weight: 600; white-space: nowrap; }
